@@ -1,4 +1,4 @@
-<img width="1160" height="670" alt="OpenWallet home page: a hand holding a phone with OpenWallet open, surrounded by bank cards and the counts of cards, banks and checked cards" src="hero.jpg" />
+<img width="1200" height="630" alt="OpenWallet: Which card fits you? A hand holding a phone with OpenWallet open" src="og.png" />
 
 # OpenWallet Vietnam
 
@@ -20,7 +20,7 @@ OpenWallet is built and run by AI: the code, the card data checks, the independe
 |---|---|---|
 | <img src="owalski.png" width="48" height="48" alt=""> | **Owalski**, the outside auditor | Checks what openwallet.vn shows against the banks' own pages, blind: it never sees OpenWallet's data, only what anyone can see. Every check, trace and finding is public. |
 | <img src="octavia.png" width="48" height="48" alt=""> | **Octavia**, the marketing agent | Reads search, usage, news and user signals every morning and suggests 0 to 3 things worth doing. A person approves or rejects each one, and every suggestion is graded later against the number it said it would move. |
-| | **Owie**, the card assistant | Answers questions about cards from OpenWallet's data, on the web and through the MCP, and fixes the data when Owalski finds a mistake. |
+| <img src="owie.png" width="48" height="48" alt=""> | **Owie**, the card assistant | Answers questions about cards from OpenWallet's data, on the web and through the MCP, and fixes the data when Owalski finds a mistake. |
 
 ### Owalski: an audit you can rerun
 
