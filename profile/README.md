@@ -1,4 +1,4 @@
-<img width="1200" height="630" alt="OpenWallet: Tối ưu mọi chi tiêu" src="og.png" />
+<img width="1200" height="630" alt="OpenWallet: Make every spend count" src="og.png" />
 
 # OpenWallet Vietnam
 
@@ -6,7 +6,7 @@
 [![MCP](https://img.shields.io/badge/MCP-mcp.openwallet.vn-7c3aed)](https://openwallet.vn/mcp)
 [![Audit](https://img.shields.io/badge/audit-Owalski-111111)](https://github.com/openwalletvn/openwallet-auditor)
 
-**Tối ưu mọi chi tiêu.** OpenWallet helps people in Vietnam spend smarter with their bank cards.
+**Make every spend count.** OpenWallet helps people in Vietnam spend smarter with their bank cards.
 
 🌐 [openwallet.vn](https://openwallet.vn)
 
