@@ -1,4 +1,4 @@
-<img width="1200" height="630" alt="OpenWallet: Which card fits you? A hand holding a phone with OpenWallet open" src="og.png" />
+<img width="1200" height="630" alt="OpenWallet: Tối ưu mọi chi tiêu" src="og.png" />
 
 # OpenWallet Vietnam
 
@@ -6,9 +6,7 @@
 [![MCP](https://img.shields.io/badge/MCP-mcp.openwallet.vn-7c3aed)](https://openwallet.vn/mcp)
 [![Audit](https://img.shields.io/badge/audit-Owalski-111111)](https://github.com/openwalletvn/openwallet-auditor)
 
-The trustworthy, current source on Vietnamese bank cards, and a quick, honest answer from it.
-
-649+ cards from 59+ banks. Fees, cashback and conditions come from the banks' own pages, and every card shows its source and the date it was checked.
+**Tối ưu mọi chi tiêu.** OpenWallet helps people in Vietnam spend smarter with their bank cards.
 
 🌐 [openwallet.vn](https://openwallet.vn)
 
